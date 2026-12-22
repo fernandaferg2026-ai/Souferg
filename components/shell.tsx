@@ -162,6 +162,10 @@ export function SiteFooter() {
         </div>
         <Groups />
       </div>
+      <div className="wrap border-t border-black/10 py-4 text-center text-[11px] text-ink/60">
+        Desenvolvido por{" "}
+        <a href="https://lacerdadrone.com.br/criacao-de-sites" target="_blank" rel="noopener noreferrer" className="hover:underline hover:text-ink transition-colors">Lacerda</a>
+      </div>
     </footer>
   );
 }
