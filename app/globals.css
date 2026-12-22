@@ -217,6 +217,10 @@ footer a:hover {
 .tile.short-breeze .cover {
   object-fit: contain;
 }
+#colecao .tile.faixa-cabelo-ferg .cover:not(.band) {
+  object-fit: cover;
+  object-position: 40% 0%;
+}
 .band {
   transform: scale(2.55);
   transform-origin: 1% 3%;
