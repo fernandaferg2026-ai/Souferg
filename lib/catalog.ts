@@ -149,7 +149,7 @@ export const catalogColor = (color: string, id: string) => {
     if (/^azul([- ]marinho)?$/i.test(color)) return "Preto";
     if (color === "Cinza-lavanda") return "Cinza";
   }
-  return color;
+  return /^azul[- ]marinho$/i.test(color) ? "Azul" : color;
 };
 
 export const selectedColor = (p: Product, value: unknown) => {
