@@ -104,7 +104,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
           const p = findProduct(i?.id);
           if (
             !p ||
-            !p.colors.includes(catalogColor(i.color)) ||
+            !p.colors.includes(catalogColor(i.color, p.id)) ||
             (p.sizes.length && !p.sizes.includes(i.size))
           ) {
             warn("Algumas opções mudaram. Confira sua seleção.");
@@ -112,7 +112,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
           }
           valid = merge(valid, {
             id: p.id,
-            color: catalogColor(i.color),
+            color: catalogColor(i.color, p.id),
             size: p.sizes.length ? i.size : "",
             qty: limit(Number(i.qty)),
           });
